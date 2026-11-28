@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+.vscode/
+.env
+
+# Datasets and training outputs
+data/
+runs/
+*.pt
