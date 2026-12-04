@@ -31,7 +31,7 @@ The first training run downloads `distilbert-base-uncased` from Hugging Face.
 ## Data
 
 The dataset is not included. The paper uses Amazon product reviews; place a CSV, TSV or
-JSON-lines file (optionally gzipped) in `data/raw/`, then run:
+JSON-lines file  in `data/raw/`, then run:
 
 ```bash
 python prepare_data.py --input data/raw/reviews.csv --output data/reviews.csv
